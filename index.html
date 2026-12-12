@@ -37,9 +37,14 @@
                     <div class="navbar-nav ml-auto">
                         <a href="#home" class="nav-item nav-link active">Home</a>
                         <a href="#about" class="nav-item nav-link">About</a>
-                        <div class="nav-item nav-mega">
-                            <a href="#service" class="nav-link nav-mega-toggle">Services <i class="fa fa-angle-down nav-mega-caret"></i></a>
-                            <div class="mega-menu" aria-label="Services menu">
+                        <div class="nav-item nav-mega" id="servicesMega">
+                            <div class="nav-mega-row">
+                                <a href="#service" class="nav-link nav-mega-link">Services</a>
+                                <button type="button" class="nav-mega-toggle" id="servicesToggle" aria-haspopup="true" aria-expanded="false" aria-controls="servicesMegaMenu" aria-label="Toggle services menu">
+                                    <i class="fa fa-angle-down nav-mega-caret" aria-hidden="true"></i>
+                                </button>
+                            </div>
+                            <div class="mega-menu" id="servicesMegaMenu" aria-label="Services menu">
                                 <div class="mega-menu-inner">
                                     <div class="mega-menu-col mega-menu-links">
                                         <p class="mega-menu-label">What I Do</p>
@@ -120,7 +125,7 @@
         <div class="hero" id="home">
             <div class="container-fluid">
                 <div class="row align-items-center">
-                    <div class="col-sm-12 col-md-6">
+                    <div class="col-sm-12 col-md-6 order-1 order-md-1">
                         <div class="hero-content">
                             <div class="hero-text">
                                 <p class="hero-anim hero-anim-1">I'm</p>
@@ -128,15 +133,21 @@
                                 <h2 class="hero-anim hero-anim-3"></h2>
                                 <div class="typed-text">Game Developer, Web Developer, Unity Developer, Automation Enthusiast, Front End Developer</div>
                             </div>
-                            <div class="hero-btn hero-anim hero-anim-4">
+                            <div class="hero-btn hero-anim hero-anim-4 d-none d-md-block">
                                 <a class="btn" href="#portfolio">View My Work</a>
                                 <a class="btn" href="#contact">Contact Me</a>
                             </div>
                         </div>
                     </div>
-                    <div class="col-sm-12 col-md-6 d-none d-md-block">
+                    <div class="col-sm-12 col-md-6 order-2 order-md-2">
                         <div class="hero-image hero-anim hero-anim-5">
                             <img src="img/hero.png" alt="Muhammad Zeeshan">
+                        </div>
+                    </div>
+                    <div class="col-12 order-3 d-md-none">
+                        <div class="hero-btn hero-btn-mobile hero-anim hero-anim-4">
+                            <a class="btn" href="#portfolio">View My Work</a>
+                            <a class="btn" href="#contact">Contact Me</a>
                         </div>
                     </div>
                 </div>
@@ -284,6 +295,16 @@
                     </div>
                     <div class="timeline-item right wow slideInRight" data-wow-delay="0.1s">
                         <div class="timeline-text">
+                            <div class="timeline-date">Aug 12, 2024</div>
+                            <h2>JavaScript Essentials</h2>
+                            <h4>Cisco / Credly</h4>
+                            <p>
+                                Completed the JavaScript Essentials course and earned a verified digital badge, strengthening core JavaScript skills for web development.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="timeline-item left wow slideInLeft" data-wow-delay="0.1s">
+                        <div class="timeline-text">
                             <div class="timeline-date">2025</div>
                             <h2>Final Year Project &mdash; Poor Bird (Top 5)</h2>
                             <h4>CTTI, Islamabad</h4>
@@ -292,7 +313,7 @@
                             </p>
                         </div>
                     </div>
-                    <div class="timeline-item left wow slideInLeft" data-wow-delay="0.1s">
+                    <div class="timeline-item right wow slideInRight" data-wow-delay="0.1s">
                         <div class="timeline-text">
                             <div class="timeline-date">July 1, 2026</div>
                             <h2>Published Poor Bird on Google Play</h2>
@@ -302,7 +323,7 @@
                             </p>
                         </div>
                     </div>
-                    <div class="timeline-item right wow slideInRight" data-wow-delay="0.1s">
+                    <div class="timeline-item left wow slideInLeft" data-wow-delay="0.1s">
                         <div class="timeline-text">
                             <div class="timeline-date">Aug 27, 2026</div>
                             <h2>Game Update &amp; Enhancements</h2>
@@ -312,23 +333,13 @@
                             </p>
                         </div>
                     </div>
-                    <div class="timeline-item left wow slideInLeft" data-wow-delay="0.1s">
+                    <div class="timeline-item right wow slideInRight" data-wow-delay="0.1s">
                         <div class="timeline-text">
                             <div class="timeline-date">2026</div>
                             <h2>Web Projects &amp; Automation</h2>
                             <h4>Freelance / Personal Projects</h4>
                             <p>
                                 Delivered a 16-page B2B website for Q Packs (qpacks.pk) hosted on Cloudflare with Formspree integration, launched the Flarix Studios website on GitHub Pages, and built practical automation workflows using n8n.
-                            </p>
-                        </div>
-                    </div>
-                    <div class="timeline-item right wow slideInRight" data-wow-delay="0.1s">
-                        <div class="timeline-text">
-                            <div class="timeline-date">Aug 12, 2024</div>
-                            <h2>JavaScript Essentials</h2>
-                            <h4>Cisco / Credly</h4>
-                            <p>
-                                Completed the JavaScript Essentials course and earned a verified digital badge, strengthening core JavaScript skills for web development.
                             </p>
                         </div>
                     </div>
@@ -442,6 +453,7 @@
                         I have completed the JavaScript Essentials course and earned a verified digital badge, demonstrating a solid foundation in JavaScript for building interactive and dynamic web experiences.
                     </p>
                     <a class="btn" href="https://www.credly.com/badges/d583a12a-10e0-4f65-9f2f-ede351eb2fe5/public_url" target="_blank" rel="noopener">View Badge</a>
+                    <a class="btn" href="pdf/JavaScriptEssentials1.pdf" target="_blank" rel="noopener">View Certificate (PDF)</a>
                 </div>
             </div>
         </div>
@@ -503,7 +515,7 @@
                             <p>
                                 Working with Zeeshan was a great experience. He is trustworthy, responsive, and genuinely cares about the quality of his work. He met every deadline and went the extra mile to make sure the result was something we could be proud of.
                             </p>
-                            <h3>Sheikh Hasnain Maqsood</h3>
+                            <h3>Sheikh Hassnain Maqsood</h3>
                             <h4>Client</h4>
                         </div>
                     </div>
@@ -517,13 +529,13 @@
         <div class="contact wow fadeInUp" data-wow-delay="0.1s" id="contact">
             <div class="container-fluid">
                 <div class="container">
-                    <div class="row align-items-stretch">
-                        <div class="col-md-4 contact-photo-col d-none d-md-block">
+                    <div class="row align-items-stretch contact-row">
+                        <div class="col-lg-7 col-md-6 contact-photo-col d-none d-md-block">
                             <div class="contact-photo" aria-hidden="true">
                                 <img src="img/contact.jpg" alt="">
                             </div>
                         </div>
-                        <div class="col-md-8">
+                        <div class="col-lg-5 col-md-6">
                             <div class="contact-form">
                                 <div id="success"></div>
                                 <form name="sentMessage" id="contactForm" action="https://formspree.io/f/xqpbpeze" method="POST" novalidate="novalidate">
@@ -608,5 +620,6 @@
 
         <!-- Template Javascript -->
         <script src="js/main.js"></script>
+        <script src="js/lightbox-custom.js"></script>
     </body>
 </html>
